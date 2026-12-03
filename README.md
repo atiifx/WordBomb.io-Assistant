@@ -20,7 +20,8 @@
 
 <br />
 
-<img src="BURAYA_YENI_EKRAN_GORUNTUSU_LINKI" alt="Bonita Interface" width="460" />
+<img src="<img width="474" height="574" alt="Ekran görüntüsü 2026-12-03 173523" src="https://github.com/user-attachments/assets/5d0a0e1e-9de0-4c95-9c95-a1345a2afff7" />
+" alt="Bonita Interface" width="460" />
 
 </div>
 
