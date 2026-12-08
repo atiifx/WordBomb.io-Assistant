@@ -23,7 +23,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5d0a0e1e-9de0-4c95-9c95-a1345a2afff7" alt="Bonita TR" width="380" />
   &nbsp;&nbsp;
-  <img src="[IKINCI_GORSEL_LINKI](https://github.com/user-attachments/assets/41612894-eb9c-4452-8493-b10cda1cdfc8)" alt="Bonita EN" width="380" />
+  <img src="https://github.com/user-attachments/assets/41612894-eb9c-4452-8493-b10cda1cdfc8" alt="Bonita EN" width="380" />
 </p>
 
 </div>
