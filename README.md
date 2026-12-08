@@ -20,8 +20,11 @@
 
 <br />
 
-<img src="<img width="474" height="574" alt="Ekran görüntüsü 2026-12-03 173523" src="https://github.com/user-attachments/assets/5d0a0e1e-9de0-4c95-9c95-a1345a2afff7" />
-" alt="Bonita Interface" width="460" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5d0a0e1e-9de0-4c95-9c95-a1345a2afff7" alt="Bonita TR" width="380" />
+  &nbsp;&nbsp;
+  <img src="IKINCI_GORSEL_LINKI" alt="Bonita EN" width="380" />
+</p>
 
 </div>
 
