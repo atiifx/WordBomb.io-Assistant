@@ -5,6 +5,7 @@
 
 [![Total Downloads](https://img.shields.io/github/downloads/atiifx/WordBomb.io-Assistant/total?style=for-the-badge&color=8b5cf6&label=DOWNLOADS)](https://github.com/atiifx/WordBomb.io-Assistant/releases/latest)
 [![Latest Release](https://img.shields.io/github/v/release/atiifx/WordBomb.io-Assistant?style=for-the-badge&color=6d28d9&label=VERSION)](https://github.com/atiifx/WordBomb.io-Assistant/releases/latest)
+![Free Trial](https://img.shields.io/badge/FREE_TRIAL-1_HOUR_(WORDBOMB--FREE)-10b981?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/WINDOWS-10%20%2F%2011%20x64-181825?style=for-the-badge&logo=windows&logoColor=a78bfa)
 ![Languages](https://img.shields.io/badge/DICTIONARIES-7%20LANGUAGES-181825?style=for-the-badge)
 
@@ -12,11 +13,13 @@
 
 [**⬇️ İNDİR / DOWNLOAD (Bonita.exe)**](https://github.com/atiifx/WordBomb.io-Assistant/releases/latest/download/Bonita.exe)
 &nbsp;·&nbsp;
+[**🎁 1 Saat Ücretsiz Dene**](#-ücretsiz-deneme--free-trial)
+&nbsp;·&nbsp;
 [**🇹🇷 Türkçe**](#-türkçe)
 &nbsp;·&nbsp;
 [**🇬🇧 English**](#-english)
 &nbsp;·&nbsp;
-[**💬 Discord:** `fdsaqwex`](#-destek--support)
+[**💬 Discord:** `fdsaqwex`](#-destek--lisans--support--licensing)
 
 <br />
 
@@ -27,6 +30,17 @@
 </p>
 
 </div>
+
+---
+
+## 🎁 Ücretsiz Deneme / Free Trial
+
+Satın almadan önce Bonita'nın tüm özelliklerini bilgisayarında **1 saat boyunca ücretsiz** test edebilirsin. Uygulama açıldığında lisans ekranına aşağıdaki deneme anahtarını girmen yeterli:
+
+<pre><code>WORDBOMB-FREE</code></pre>
+
+> **🇹🇷 TR:** Süre, cihaz başına ilk giriş yaptığın anda başlar (1 saat). Deneme süren dolduğunda uygulama içindeki yönlendirme butonundan veya Discord üzerinden tam sürüm lisans alabilirsin.  
+> **🇬🇧 EN:** Your 1-hour trial starts upon your first login per device. Once your trial ends, use the in-app Discord button or reach out on Discord to get a full license.
 
 ---
 
@@ -45,12 +59,12 @@
 | **7 Dilli Bulut Sözlük** | Türkçe, İngilizce, Portekizce, Fransızca, İspanyolca, Almanca ve İtalyanca sözlükleri buluttan otomatik güncellenir. |
 | **Yayın Koruması & Mini Mod** | OBS ve Discord ekran paylaşımlarında görünmezlik modu (**Gizli / Yayın**), saydamlık ayarı (`%100 / %85 / %70`), her zaman üstte tutma ve kompakt **Mini Mod**. |
 | **Oyun Modları & Filtre** | **Orijinal** ve **Zincir (Chain)** modlarıyla tam uyumlu; çift tutamaçlı `0–45` harf uzunluğu aralığı. |
-| **Tek Tıkla Güncelleme** | Yeni sürümler uygulama içinden otomatik indirilir ve kurulur; HWID korumalı canlı lisans altyapısı. |
+| **Tek Tıkla Güncelleme & Discord** | Yeni sürümler uygulama içinden otomatik indirilir; süre hatırlatma ve tek tıkla Discord yönlendirmesiyle kesintisiz lisans yenileme. |
 
 ### Kurulum & Hızlı Başlangıç
 
 1. En güncel **[Bonita.exe](https://github.com/atiifx/WordBomb.io-Assistant/releases/latest/download/Bonita.exe)** dosyasını indir ve çalıştır *(kurulum gerektirmez)*.
-2. Lisans anahtarını girerek oturum aç.
+2. Lisans anahtarını girerek oturum aç *(1 saatlik ücretsiz deneme için **`WORDBOMB-FREE`** kullanabilirsin)*.
 3. Panelden **WordBomb.io** veya **Discord Web** butonuna basarak dahili oyun tarayıcısını aç ve odaya katıl.
 4. Sözlük dilini, `WPM` tavanını ve davranış seçeneklerini ayarla.
 5. **`F4`** ile tam otomatik modu başlat veya sıra sana geldiğinde **`F2`** ile tek tur yazdır.
@@ -87,12 +101,12 @@ Bonita, kaynak kod koruması ve tek dosya sıkıştırma içerdiği için ilk ç
 | **7-Language Cloud Dictionary** | Auto-syncing cloud dictionaries for Turkish, English, Portuguese, French, Spanish, German, and Italian. |
 | **Stream-Proof & Mini Mode** | Capture-exclusion stealth mode for Discord/OBS screen sharing, window opacity (`100% / 85% / 70%`), Always-on-Top, and compact **Mini Mode**. |
 | **Modes & Length Control** | Full support for **Original** and **Chain** game modes with a dual-thumb `0–45` character length slider. |
-| **Auto-Updater & HWID Security** | Standalone single-file executable with built-in one-click updates and live HWID license protection. |
+| **Auto-Updater & Discord Sync** | Standalone single-file executable with built-in one-click updates, smart expiry reminders, and direct Discord renewal integration. |
 
 ### Quick Start
 
 1. Download and run **[Bonita.exe](https://github.com/atiifx/WordBomb.io-Assistant/releases/latest/download/Bonita.exe)** *(portable, no installation needed)*.
-2. Enter your license key to sign in.
+2. Enter your license key to sign in *(use **`WORDBOMB-FREE`** for a free 1-hour trial)*.
 3. Click **WordBomb.io** or **Discord Web** inside Bonita to open the built-in browser and join a lobby.
 4. Configure your dictionary language, `WPM` cap, and behavior toggles.
 5. Press **`F4`** for full automation or **`F2`** to type a single turn on demand.
@@ -116,8 +130,9 @@ Because Bonita is packaged as a protected, compressed single-file executable, Wi
 
 ### 💬 Destek & Lisans / Support & Licensing
 
-* **Discord:** `fdsaqwex`
-* **System Requirements:** Windows 10 / 11 (64-bit)
+- **Discord:** `fdsaqwex`
+- **Free Trial Key (1 Hour):** `WORDBOMB-FREE`
+- **System Requirements:** Windows 10 / 11 (64-bit)
 
 <div align="center">
 <sub>Built with precision by <b>atii</b></sub>
